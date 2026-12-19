@@ -7,7 +7,7 @@ Chelsea FCの試合予定を取得し、カレンダーアプリで購読でき�
 カレンダーアプリの「URLで追加」「照会カレンダー」などの機能に、公開先のICS URLを登録してください。このリポジトリを標準のGitHub Pages URLで公開した場合、URLは次のとおりです。
 
 ```text
-https://fcf-kando.github.io/chelsea-calendar/chelsea.ics
+https://kando61.github.io/chelsea-calendar/chelsea.ics
 ```
 
 実際の公開先は、GitHub Actionsのデプロイ結果またはリポジトリの **Settings → Pages** で確認できます。
